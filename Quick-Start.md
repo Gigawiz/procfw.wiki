@@ -6,7 +6,7 @@ At the time of writing this article, PRO CFW supports 4 different PSP Kernels; 6
 # Installation
 You have read the introduction and now know your PSP is compatible with PRO CFW. Now it's time to install the Aftermarket Firmware Modules into your system.
 
-Grab the latest binary release from the Downloads Page and unpack it. You will find two (or three, if you got the 6.20 / 6.39 / 6.60 version) folders of interest which you will use to install and operate the Aftermarket Firmware.
+Grab the latest binary release from the Downloads Page and unpack it. You will find two (or three, if you got the 6.20 / 6.39 / 6.60 / 6.61 version) folders of interest which you will use to install and operate the Aftermarket Firmware.
 
 PROUPDATE - Application to install the Aftermarket Module
 FastRecovery - Application to QuickStart Aftermarket Modules
