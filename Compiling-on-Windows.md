@@ -1,6 +1,9 @@
 # Introduction
 After being requested by several people here is a compilation guide for PRO CFW on Windows Operating Systems using Cygwin.
 
+## Side Note
+I have not tested this guide since it was written by the original creators of ProCFW.
+
 # Instructions
 In this tutorial I will use the Cygwin Bash Shell to reproduce a Linux-Like Environment for PSP Development, capable of compiling not only but also PRO CFW.
 
