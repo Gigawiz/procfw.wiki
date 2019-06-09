@@ -1,7 +1,7 @@
 # Introduction
 Before installing, you need to make sure your PSP is compatible.
 
-At the time of writing this article, PRO CFW supports 5 different PSP Kernels; 6.20, 6.35, 6.39, 6.60, 6.61 If your PSP runs a firmware, lower or equal to 6.61, your PSP should be compatible with PRO CFW. Should your PSP run a firmware, lower than your target PRO Base Kernel Version, grab and install the appropriate Update File from the mirror chart below.
+At the time of writing this article, PRO CFW supports 5 different PSP Kernels; 6.20, 6.35, 6.39, 6.60 and 6.61. If your PSP runs a firmware, lower or equal to 6.61, your PSP should be compatible with PRO CFW. Should your PSP run a firmware, lower than your target PRO Base Kernel Version, grab and install the appropriate Update File from the mirror chart below.
 
 # Installation
 You have read the introduction and now know your PSP is compatible with PRO CFW. Now it's time to install the Aftermarket Firmware Modules on your system. Grab the latest binary release from the Download Page and unpack it. You will find two (or three, if you got the 6.20 / 6.39 / 6.60 / 6.61 version) folders of interest which you will use to install and operate the Aftermarket Firmware.
