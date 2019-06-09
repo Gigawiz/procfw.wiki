@@ -1,5 +1,5 @@
 # Introduction
-This tutorial will guide you on how to setup a working development environment for compiling the PRO CFW source code on Ubuntu Linux (this guide has been tested on Ubuntu and LUbuntu [18.04]). This guide assumes you have basic knowledge of how to operate the Linux operating system and how to use the bash terminal. 
+This tutorial will guide you on how to setup a working development environment for compiling the PRO CFW source code on Ubuntu Linux (this guide has been tested on Ubuntu and lubuntu [18.04]). This guide assumes you have basic knowledge of how to operate the Linux operating system and how to use the bash terminal. 
 
 # Setting up the PSPSDK
 Due to problems with the PSPSDK subversion repository, this tutorial will explain an alternative and easier route on how to setup a minimalistic PSPSDK for compiling the PRO CFW.
